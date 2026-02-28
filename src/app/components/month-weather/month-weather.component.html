@@ -1,0 +1,26 @@
+<div>
+<h2>הצגת מזג-אויר להחודש:</h2>
+@if( arrweather.length==0){
+ <p>אין נתוני מזג אויר להצגה</p>
+ }
+ @if( arrweather.length>0){
+    <ul>
+  @for(w of  arrweather ;track $index;let i=$index){
+<div [style.background-color]="
+    w.description== 'שמשי'?'yellow' :
+    w.description=='מעונן' ?'gray':
+      w.description === 'גשום' ? 'blue' :
+          w.description === 'סוער' ? 'lightblue' 
+          : 'white'
+    "> 
+    <li >תאריך:{{w.date}}</li>
+     <li>טמפרטורה: {{ w.temperature }}</li>
+     <li>תיאור: {{ w.description }}</li>
+    <li> משקעים: {{ w.mashkaim}}</li>
+   <button (click)="removeWeather(i)">מחק</button>
+   </div> 
+  }
+  </ul>
+ }
+</div>
+

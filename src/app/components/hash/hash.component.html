@@ -1,0 +1,14 @@
+<p>hash works!</p>
+<div>
+    <label>הכנס צופן:</label>
+    <input type="password" [(ngModel)]="word">
+    <select [(ngModel)] ="selectActions">
+        <option value="את בש">את בש</option>
+        <option value="גימטריה">גימטריה</option>
+        <option value="אות אחרי">אות אחרי</option>
+    </select>
+    <h2>
+        התוצאה היא:
+        {{result()}}
+    </h2>
+</div>

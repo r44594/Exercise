@@ -1,0 +1,20 @@
+<div>
+   <h2>הוספת נתוני מזג אוויר ליום:</h2>
+  <label>תאריך:</label>
+  <input type="date" [(ngModel)]="newWeather.date">
+
+  <label>טמפרטורה:</label>
+  <input type="number" [(ngModel)]="newWeather.temperature">
+
+  <label>משקעים:</label>
+  <input type="number" [(ngModel)]="newWeather.mashkaim">
+
+  <label>תיאור:</label>
+  <select [(ngModel)]="newWeather.description">
+   <option value="שמשי">שמשי</option>
+     <option value="מעונן">מעונן</option>
+       <option value="גשום">גשום</option>
+       <option value="סוער">סוער</option>
+  </select>
+  <button (click)="addweather()">הוספת תחזית יומית:</button>
+</div>

@@ -1,0 +1,12 @@
+
+<h1>{{chazara}}</h1>
+<select class="select" [(ngModel)]="actionselect" (change)="last()">
+ <option value="">בחר משימה:</option>
+ @for( t of arrtasks;track $index){
+     <option value="{{t}}">{{t}}</option>
+ }
+</select>
+<h2>משימות אחרונות:</h2>
+@for(l of arrlast;track $index){
+    <p>{{l}} <button class="b" (click)="delete()">delete_task</button></p>
+}

@@ -1,0 +1,24 @@
+
+<div class="d">
+  <h2>{{choose}}</h2>  
+   
+  <select class="select" [(ngModel)]="selectcolor" (change)="changecolor()">
+    <option value="">בחר צבע:</option>
+    @for(c of arrcolor;track $index){
+        <option value="{{c}}">{{c}}</option>
+    }
+  </select>
+  
+    <div class="circle" [style.background-color]="selectcolor">
+    </div>
+    <br>
+     <br>
+   
+    <h3>3 צבעים אחרונים שנבחרו:</h3>
+    <ul>
+        @for(c of arr3last; track $index ){
+            <li>{{c}}</li>
+        }
+    </ul>
+     <p>{{massage}}</p>
+</div> 

@@ -1,0 +1,17 @@
+.circle{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; 
+    margin: 20px 0;
+    border: 3px solid #333;
+}
+.select{
+    height: 60px;
+    width: 120px;
+    padding: 10px 15px;
+    margin: 8px;
+    background-color: rgb(234, 237, 236);
+    border: 3px solid #333;
+    border-radius: 5px;
+    cursor: pointer;
+}
